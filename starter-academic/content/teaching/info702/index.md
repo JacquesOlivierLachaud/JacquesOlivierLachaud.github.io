@@ -42,7 +42,7 @@ informations.
 ### Divers
 
 * [TD sur les rationnels](/misc/td-rationnels) POO, surcharge d'opérateurs
-
+* [CC1 Interrogation de C++ – bases, POO et mémoire](TDs/cc1.pdf) / [Solution](TDs/cc1-sol.pdf)
 
 ### TPs
 
