@@ -7,11 +7,11 @@ summary: "(Best student paper award at DGMM'2025)"
 authors:
 - Romain Negro
 - admin
-tags: [ "digital geometry", "Visibility", "Geometric inference", "Digital normal estimation", "3D" ]
+tags: [ "digital geometry", "visibility", "geometric inference", "digital normal estimation", "3D" ]
 categories: []
 date: '2025-11-01'
 lastmod: 2025-11-03T17:39:55+01:00
-featured: true
+featured: false
 draft: false
 
 # Featured image
