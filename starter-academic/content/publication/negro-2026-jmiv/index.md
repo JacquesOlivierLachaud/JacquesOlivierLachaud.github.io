@@ -5,7 +5,8 @@ title: From Visibility on Digitized Shapes to Convergence of a Saliency-Aware No
 subtitle: ''
 summary: ''
 authors:
-- Romain Negro, admin
+- Romain Negro
+- admin
 tags: [ "digital geometry", "visibility", "geometric inference", "digital normal estimation", "3D" ]
 categories: []
 date: '2026-10-10'
