@@ -11,7 +11,7 @@ tags: [ "digital geometry", "surface approximation", "digital convexity", "3D" ]
 categories: []
 date: '2025-11-01'
 lastmod: 2025-11-03T17:39:55+01:00
-featured: true
+featured: false
 draft: false
 
 # Featured image

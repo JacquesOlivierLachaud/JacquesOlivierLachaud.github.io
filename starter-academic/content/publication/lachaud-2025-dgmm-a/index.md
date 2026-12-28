@@ -12,7 +12,7 @@ tags: [ "digital geometry", "geometric inference", "Gauss digitization", "convex
 categories: []
 date: '2025-11-01'
 lastmod: 2025-11-03T17:39:55+01:00
-featured: true
+featured: false
 draft: false
 
 # Featured image
