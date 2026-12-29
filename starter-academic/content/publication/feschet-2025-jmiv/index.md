@@ -11,7 +11,7 @@ tags: [ "digital geometry", "digital convexity", "full convexity", "envelope ope
 categories: []
 date: '2025-01-25'
 lastmod: '2025-01-25'
-featured: true
+featured: false
 draft: false
 url_code: 'https://dgtal-team.github.io/doc-nightly/moduleDigitalConvexity.html'
 

@@ -10,7 +10,7 @@ tags: [ "digital geometry", "digital convexity", "full convexity", "shortest pat
 categories: []
 date: '2022-01-01'
 lastmod: 2022-11-03T17:39:45+01:00
-featured: true
+featured: false
 draft: false
 url_code: 'https://dgtal-team.github.io/doc-nightly/moduleDigitalConvexity.html'
 
